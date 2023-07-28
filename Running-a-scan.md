@@ -44,9 +44,9 @@ x1, y1,
 ```
 Newline characters are ignored.
 
-# Output
+# Data format
 
-## JSON format
+## JSON
 
 Used by `device0`.
 
