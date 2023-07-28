@@ -21,20 +21,20 @@ Each hardware item has an address field where you specify either its serial port
 
 Settings for positioning are dependent upon which device Algae is controlling. 
 
-### `device0`
+### `device0` - 2D system
 
 Center the target in the chamber and then press `Set Origin` to set the CNC's origin to that position.
 
-### Working area
+Working area
 
 The working area refers to the physical dimensions of the scanning chamber. `radius` is the distance from the antennas to the center of the chamber,
 and `padding` is a buffer distance from the antenna that target is not able to move into. For example if the padding is 20mm, then the target will always be at least 20mm from the antennas.
 
-### Target type
+Target type
 
 The target type specifies the target's geometry which can be either circular or rectangular.
 
-### Position type
+Position type
 
 `Random uniform 2D` -> Moves the target to random points in the XY plane.
 
