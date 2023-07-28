@@ -43,3 +43,13 @@ x1, y1,
 ...
 ```
 Newline characters are ignored.
+
+# Output
+
+## JSON format
+
+Used by `device0`.
+
+Algae outputs the data for each S parameter in a separate .json file.
+The data is stored as a dictionary containing keys formatted as `txrx` where `tx` is the transmitting antenna and `rx` is the receiving one.
+For each `txrx` real and imaginary parts of the S parameter are stored in `real` and `imag` respectively. The index of the real and imaginary arrays corresponds to each frequency stored in `freqs`. For example, to get the S parameter at `freq[5]` you would retrieve `real[5]` and `imag[5]` for all `txrx` pairs.
