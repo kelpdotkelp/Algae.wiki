@@ -13,7 +13,7 @@ Each hardware item has an address field where you specify either its serial port
 
 `Display Resources` -> Opens a window that lists all the address of all connected serial and VISA devices.
 
-`Connect` -> Algae attempts to connect to each resource use the supplied addresses.
+`Connect` -> Algae attempts to connect to each resource using the supplied addresses.
 
 # Positioning
 
